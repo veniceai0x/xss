@@ -1,3 +1,3 @@
-from .analyzer import Parameter, analyze_path
+from .analyzer import AnalysisResult, Finding, Parameter, analyze_file, analyze_path, analyze_paths
 
-__all__ = ["Parameter", "analyze_path"]
+__all__ = ["AnalysisResult", "Finding", "Parameter", "analyze_file", "analyze_path", "analyze_paths"]
